@@ -1,5 +1,5 @@
 // Bump LATEST_VERSION after every Lumark release. The download URLs are built from it.
-export const LATEST_VERSION = '0.9.0';
+export const LATEST_VERSION = '0.10.2';
 
 export const GITHUB_URL = 'https://github.com/AlbertArakelyan/Lumark';
 export const RELEASES_URL = `${GITHUB_URL}/releases`;
