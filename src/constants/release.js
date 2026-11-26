@@ -1,5 +1,5 @@
 // Bump LATEST_VERSION after every Lumark release. The download URLs are built from it.
-export const LATEST_VERSION = '0.12.0';
+export const LATEST_VERSION = '0.12.1';
 
 export const GITHUB_URL = 'https://github.com/AlbertArakelyan/Lumark';
 export const RELEASES_URL = `${GITHUB_URL}/releases`;
@@ -19,13 +19,14 @@ export const DOWNLOADS = [
     icon: 'apple',
     options: [
       {
+        label: 'Download for Apple Silicon',
+        tooltip: 'For Macs with an M1, M2, M3 or newer chip',
+        url: assetUrl(`Lumark_${LATEST_VERSION}_aarch64.dmg`),
+      },
+      {
         label: 'Download for Intel',
         tooltip: 'For Macs with an Intel processor',
         url: assetUrl(`Lumark_${LATEST_VERSION}_x64.dmg`),
-      },
-      {
-        label: 'Download for Apple Silicon (coming soon)',
-        tooltip: 'For Macs with an M1, M2, M3 or newer chip',
       },
     ],
   },
