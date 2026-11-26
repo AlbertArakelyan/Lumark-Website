@@ -21,7 +21,11 @@ The editing pane is a code editor tuned for Markdown:
 
 - Markdown syntax highlighting and line numbers.
 - Long lines wrap instead of scrolling sideways.
-- Undo and redo, find and replace, and multiple cursors. See [Keyboard shortcuts](../keyboard-shortcuts.mdx).
+- Shortcuts for bold, italic, underline, strikethrough, inline code and links.
+- <kbd>Tab</kbd> and <kbd>Shift</kbd> + <kbd>Tab</kbd> indent and outdent, and lists continue when you press <kbd>Enter</kbd>.
+- Undo and redo, find and replace, and multiple cursors.
+
+See [Keyboard shortcuts](../keyboard-shortcuts.mdx) for the full list.
 
 ## The preview pane
 

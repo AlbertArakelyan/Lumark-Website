@@ -5,13 +5,48 @@ description: Keyboard shortcuts in Lumark.
 
 # Keyboard shortcuts
 
-:::info[Coming soon]
-Formatting shortcuts such as <kbd>Ctrl</kbd> + <kbd>B</kbd> for bold, <kbd>Ctrl</kbd> + <kbd>I</kbd> for italic and <kbd>Ctrl</kbd> + <kbd>U</kbd> for underline, plus <kbd>Tab</kbd> / <kbd>Shift</kbd> + <kbd>Tab</kbd> for indenting, are on the [roadmap](https://github.com/AlbertArakelyan/Lumark#roadmap). This page will list them once they ship.
-:::
+These shortcuts work in the editing pane. On macOS, use <kbd>Cmd</kbd> wherever <kbd>Ctrl</kbd> is shown.
 
-## Available today
+## Formatting
 
-The editing pane already supports the standard editing keys. On macOS, use <kbd>Cmd</kbd> wherever <kbd>Ctrl</kbd> is shown.
+Each formatting shortcut wraps the selected text in the matching Markdown. With nothing selected, it inserts an empty pair and puts the cursor inside, so you can type straight away. Pressing the same shortcut again removes the formatting, whether or not your selection includes the markers.
+
+| Action | Shortcut | Result |
+| --- | --- | --- |
+| Bold | <kbd>Ctrl</kbd> + <kbd>B</kbd> | `**text**` |
+| Italic | <kbd>Ctrl</kbd> + <kbd>I</kbd> | `*text*` |
+| Underline | <kbd>Ctrl</kbd> + <kbd>U</kbd> | `<u>text</u>` |
+| Strikethrough | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>X</kbd> | `~~text~~` |
+| Inline code | <kbd>Ctrl</kbd> + <kbd>E</kbd> | `` `text` `` |
+| Link | <kbd>Ctrl</kbd> + <kbd>K</kbd> | `[text](url)` |
+
+Bold and italic combine: using both on the same text gives `***text***`, and either shortcut then removes only its own part.
+
+Markdown has no underline syntax, so underline uses the HTML `<u>` tag. Lumark's preview renders it, but other Markdown apps may show the tag as plain text.
+
+The link shortcut uses the selected text as the link text and selects the `url` placeholder, so you can type or paste the address over it. With nothing selected, the cursor goes between the brackets. You can also select some text and paste a URL over it to turn the text into a link.
+
+## Indenting
+
+| Action | Shortcut |
+| --- | --- |
+| Insert an indent at the cursor, or indent the selected lines | <kbd>Tab</kbd> |
+| Outdent the current or selected lines | <kbd>Shift</kbd> + <kbd>Tab</kbd> |
+
+An indent is two spaces, enough to nest a list item under the one above it.
+
+Because <kbd>Tab</kbd> indents, it doesn't move keyboard focus out of the editor. To leave the editor with the keyboard, press <kbd>Esc</kbd> and then <kbd>Tab</kbd>.
+
+## Lists
+
+| Action | Shortcut |
+| --- | --- |
+| Continue the list or quote on the next line | <kbd>Enter</kbd> |
+| Remove the list marker before the cursor | <kbd>Backspace</kbd> |
+
+Pressing <kbd>Enter</kbd> on an empty list item ends the list.
+
+## Editing
 
 | Action | Shortcut |
 | --- | --- |
@@ -24,7 +59,7 @@ The editing pane already supports the standard editing keys. On macOS, use <kbd>
 | Copy line up / down | <kbd>Shift</kbd> + <kbd>Alt</kbd> + <kbd>↑</kbd> / <kbd>↓</kbd> |
 | Delete line | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>K</kbd> |
 
-When naming a folder or note:
+## Naming a folder or note
 
 | Action | Shortcut |
 | --- | --- |

@@ -7,6 +7,8 @@ description: The Markdown that Lumark's preview renders, from basic formatting t
 
 Lumark's preview renders [GitHub-flavoured Markdown](https://github.github.com/gfm/). This page lists everything it supports, with the syntax to type in the editor. Switch to **Split** mode to see each example rendered as you type it.
 
+You don't have to type every marker by hand: bold, italic, underline, strikethrough, inline code and links each have a [keyboard shortcut](../keyboard-shortcuts.mdx#formatting).
+
 ## Headings
 
 Use `#` symbols. More symbols mean a smaller heading.
